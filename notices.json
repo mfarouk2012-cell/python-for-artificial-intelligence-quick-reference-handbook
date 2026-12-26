@@ -1,0 +1,7 @@
+{
+ "N1":{"branch":"North","item":"camera","start":"2026-01-01","end":"2026-05-01","text":"How long can I borrow a camera? Seven days."},
+ "N2":{"branch":"North","item":"camera","start":"2026-05-01","end":null,"text":"Camera loans last three days."},
+ "S1":{"branch":"South","item":"camera","start":"2026-01-01","end":null,"text":"South lends cameras for seven days."},
+ "N3":{"branch":"North","item":"tripod","start":"2026-01-01","end":null,"text":"A tripod loan lasts five days."},
+ "N4":{"branch":"North","item":"camera","start":"2026-05-10","end":null,"text":"The camera loan period is five days."}
+}
